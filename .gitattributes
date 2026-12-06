@@ -1,0 +1,4 @@
+# LightGBM stores byte offsets in model files. Preserve their exact bytes.
+/models/*.txt -text
+/data/public/*.parquet -text
+
