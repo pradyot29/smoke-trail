@@ -1,0 +1,7 @@
+streamlit==1.48.1
+pandas==2.2.3
+pyarrow==20.0.0
+numpy==2.2.6
+lightgbm==4.6.0
+plotly==6.3.0
+pydeck==0.9.1

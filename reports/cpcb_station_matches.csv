@@ -1,0 +1,57 @@
+cpcb_id,station_id,cpcb_name,openaq_name,distance_km,same_name
+site_124,17,"R K Puram, Delhi - DPCC","R K Puram, Delhi - DPCC",0.0,True
+site_125,50,"Punjabi Bagh, Delhi - DPCC","Punjabi Bagh, Delhi - DPCC",0.0,True
+site_146,301,"Vikas Sadan, Gurugram - HSPCB","Vikas Sadan, Gurugram - HSPCB",0.0,True
+site_119,5586,"Sirifort, Delhi - CPCB","Sirifort, Delhi - CPCB",0.0,True
+site_117,5613,"ITO, Delhi - CPCB","ITO, New Delhi - CPCB",0.0,True
+site_115,5622,"NSIT Dwarka, Delhi - CPCB","NSIT Dwarka, Delhi - CPCB",0.0,True
+site_118,5626,"DTU, Delhi - CPCB","DTU, New Delhi - CPCB",0.0,True
+site_113,5630,"Shadipur, Delhi - CPCB","Shadipur, Delhi - CPCB",0.0,True
+site_144,5665,"Vasundhara, Ghaziabad - UPPCB","Vasundhara, Ghaziabad - UPPCB",0.0,True
+site_122,6358,"Mandir Marg, Delhi - DPCC","Mandir Marg, New Delhi - DPCC",0.0,True
+site_114,6359,"IHBAS, Dilshad Garden, Delhi - CPCB","IHBAS, Dilshad Garden,New Delhi - CPCB",0.0,True
+site_5082,6924,"Indirapuram, Ghaziabad - UPPCB","Indirapuram, Ghaziabad - UPPCB",0.0,True
+site_1425,6929,"Major Dhyan Chand National Stadium, Delhi - DPCC","Major Dhyan Chand National Stadium, Delhi - DPCC",0.0,True
+site_1422,6931,"Dwarka-Sector 8, Delhi - DPCC","Dwarka-Sector 8, Delhi - DPCC",0.0,True
+site_5024,6932,"Alipur, Delhi - DPCC","Alipur, Delhi - DPCC",0.0,True
+site_1421,6934,"Dr. Karni Singh Shooting Range, Delhi - DPCC","Dr. Karni Singh Shooting Range, Delhi - DPCC",0.0,True
+site_5045,6936,"Arya Nagar, Bahadurgarh - HSPCB","Arya Nagar, Bahadurgarh - HSPCB",0.0,True
+site_1435,6938,"Vivek Vihar, Delhi - DPCC","Vivek Vihar, Delhi - DPCC",0.0,True
+site_5039,6953,"Sector-2 IMT, Manesar - HSPCB","Sector-2 IMT, Manesar - HSPCB",0.0,True
+site_1424,6957,"Jawaharlal Nehru Stadium, Delhi - DPCC","Jawaharlal Nehru Stadium, Delhi - DPCC",0.0,True
+site_5122,6988,"Sector-116, Noida - UPPCB","Sector-116, Noida - UPPCB",0.0,True
+site_5083,7005,"Loni, Ghaziabad - UPPCB","Loni, Ghaziabad - UPPCB",0.0,True
+site_1423,8235,"Jahangirpuri, Delhi - DPCC","Jahangirpuri, Delhi - DPCC",0.0,True
+site_1428,8239,"Okhla Phase-2, Delhi - DPCC","Okhla Phase-2, Delhi - DPCC",0.0,True
+site_1429,8365,"Nehru Nagar, Delhi - DPCC","Nehru Nagar, Delhi - DPCC",0.0,True
+site_1560,8472,"Bawana, Delhi - DPCC","Bawana, Delhi - DPCC",0.0,True
+site_1432,8475,"Sonia Vihar, Delhi - DPCC","Sonia Vihar, Delhi - DPCC",0.0,True
+site_1434,8915,"Wazirpur, Delhi - DPCC","Wazirpur, Delhi - DPCC",0.0,True
+site_1420,8917,"Ashok Vihar, Delhi - DPCC","Ashok Vihar, Delhi - DPCC",0.0,True
+site_1562,10484,"Sri Aurobindo Marg, Delhi - DPCC","Sri Aurobindo Marg, Delhi - DPCC",0.0,True
+site_1426,10485,"Narela, Delhi - DPCC","Narela, Delhi - DPCC",0.0,True
+site_1561,10486,"Mundka, Delhi - DPCC","Mundka, Delhi - DPCC",0.0,True
+site_1427,10488,"Najafgarh, Delhi - DPCC","Najafgarh, Delhi - DPCC",0.0,True
+site_5341,10820,"Sector 30, Faridabad - HSPCB","Sector 30, Faridabad - HSPCB",0.0,True
+site_5345,10825,"Sector-51, Gurugram - HSPCB","Sector-51, Gurugram - HSPCB",0.0,True
+site_1430,10831,"Rohini, Delhi - DPCC","Rohini, Delhi - DPCC",0.0,True
+site_5344,10900,"Teri Gram, Gurugram - HSPCB","Teri Gram, Gurugram - HSPCB",0.0,True
+site_263,10908,"Sector 11, Faridabad - HSPCB","Sector 11, Faridabad - HSPCB",0.0,True
+site_5340,10920,"New Industrial Town, Faridabad - HSPCB","New Industrial Town, Faridabad - HSPCB",0.0,True
+site_5393,11603,"Chandni Chowk, Delhi - IITM","Chandni Chowk, Delhi - IITM",0.0,True
+site_5395,11607,"Lodhi Road, Delhi - IITM","Lodhi Road, Delhi - IITM",0.0,True
+site_6060,6148686,"IIT Delhi, Delhi - IITM","IIT Delhi, Delhi - IITM",0.0,True
+site_6081,6254594,"Talkatora Garden, Delhi - DPCC","Talkatora Garden, Delhi - DPCC",0.0,True
+site_6076,6254663,"JNU, Delhi - DPCC","JNU, Delhi - DPCC",0.0,True
+site_6077,6254664,"NSUT Jaffarpur, Delhi - DPCC","NSUT Jaffarpur, Delhi - DPCC",0.0,True
+site_6079,6254665,"Commonwealth Sports Complex, Delhi - DPCC","Commonwealth Sports Complex, Delhi - DPCC",0.0,True
+site_6080,6254666,"IGNOU_Maidan Garhi, Delhi - DPCC","IGNOU_Maidan Garhi, Delhi - DPCC",0.0,True
+site_6078,6257818,"Cantonment Area, Delhi - DPCC","Cantonment Area, Delhi - DPCC",0.0,True
+site_6089,6299494,"Prashant Garden, Khora - UPPCB","Prashant Garden, Khora - UPPCB",0.0,True
+site_6091,6299678,"Ved Vihar-Loni, Ghaziabad - UPPCB","Ved Vihar-Loni, Ghaziabad - UPPCB",0.0,True
+site_301,5509,"Anand Vihar, Delhi - DPCC","Anand Vihar, Delhi - DPCC",3.9504428256099155e-13,True
+site_1431,6960,"Patparganj, Delhi - DPCC","Patparganj, Delhi - DPCC",0.0017130109584869528,True
+site_104,5541,"Burari Crossing, Delhi - IITM","Burari Crossing, New Delhi - IMD",0.0,False
+site_153,5598,"Sector-125, Noida - UPPCB","Sector - 125, Noida, UP - UPPCB",0.0,False
+site_103,5627,"CRRI Mathura Road, Delhi - IITM","CRRI Mathura Road, New Delhi - IMD",0.0,False
+site_106,5650,"IGI Airport (T3), Delhi - IITM","IGI Airport (T3), Delhi - IMD",0.0,False
