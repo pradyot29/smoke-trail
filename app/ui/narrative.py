@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 
 from smoketrail.dashboard import headline_station, latest_future, nearest_forecast
-from smoketrail.settings import IST, load
+from smoketrail.settings import IST
 from .aqi import band, display_values, number
 
 FIRE_THRESHOLD = 20
@@ -141,12 +141,3 @@ def build_story(forecast, stations, observations, detections, arrivals, as_of, s
         observed = observed.dropna(subset=['aqi'])
         observed.name.map(station_label)
     return Story(future,observed,recent_fires(detections,as_of),incoming(arrivals,as_of),as_of,scale)
-
-def latest_story(as_of, scale='CPCB'):
-    def optional(name):
-        try:
-            return load(name)
-        except FileNotFoundError:
-            return pd.DataFrame()
-    return build_story(optional('latest_forecast'),optional('stations'),optional('latest_observations'),
-                       optional('latest_fires'),optional('latest_arrivals'),as_of,scale)

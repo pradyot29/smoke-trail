@@ -50,10 +50,12 @@ To change the subdomain later, open the app's menu in the Community Cloud worksp
 ## Local commands
 
 ```powershell
-py -3.11 -m venv .venv
+if (!(Test-Path .venv)) { py -3.11 -m venv .venv }
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py
 ```
+
+If you are starting on a new Windows machine, install Python 3.11 with the Python launcher first. This project already has a local virtual environment.
 
 For maintenance, install `requirements-dev.txt`, then use the following commands from the repository root. The local collector accepts environment variables, `.streamlit/secrets.toml`, or `.env`.
 

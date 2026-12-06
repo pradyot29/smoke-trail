@@ -48,8 +48,6 @@ def branded_header(now,issued):
                         f'<div><h1>Smoke Trail</h1><p>Know when the smoke reaches Delhi.</p></div></div>'
                         f'<div class="brand-live"><span><i class="live-dot"></i> LIVE</span>'
                         f'<small>{escape(stamp)}</small></div></div>',unsafe_allow_html=True)
-        with action:
-            return st.button('↻',key='refresh-icon',help='Refresh forecast')
 
 def hero(story,met,issued,key,replay=False):
     with st.container(key=f'{key}-hero-shell'):

@@ -1,5 +1,7 @@
 # Smoke Trail
 
+The public dashboard reads a precomputed bundle and runs without API keys. See [DEPLOY.md](DEPLOY.md) for Community Cloud and the scheduled refresh. The steps below also support local model development.
+
 Predict hourly PM2.5 at Delhi monitoring stations up to 48 hours ahead using recent pollution, weather and smoke transport from fires detected in Punjab and Haryana.
 
 ```text
