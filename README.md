@@ -1,8 +1,8 @@
 # Smoke Trail
 
-The public dashboard reads a precomputed bundle and runs without API keys. See [DEPLOY.md](DEPLOY.md) for Community Cloud and the scheduled refresh. The steps below also support local model development.
+**[Open the live Smoke Trail dashboard](https://smoke-trail-delhi.streamlit.app/)**
 
-Predict hourly PM2.5 at Delhi monitoring stations up to 48 hours ahead using recent pollution, weather and smoke transport from fires detected in Punjab and Haryana.
+Smoke Trail forecasts hourly PM2.5 at Delhi monitoring stations up to 48 hours ahead using recent pollution, weather, and modeled smoke transport from fires detected in Punjab and Haryana. The public dashboard uses precomputed data and needs no API keys. See [DEPLOY.md](DEPLOY.md) for hosting and refresh instructions.
 
 ```text
 NASA FIRMS -> daily fire clusters -> hourly parcel releases --+
@@ -95,4 +95,10 @@ The first part of 2025 selected LightGBM settings and the parcel feature family.
 
 Use archived forecast vintages to measure the live skill gap, test precipitation scavenging and boundary-layer mixing in the transport model, and measure uncertainty calibration by station and season. If OpenAQ coverage is inadequate, check whether CPCB can supply the missing station histories.
 
+## Data sources
+
 Data sources are [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/), [OpenAQ](https://openaq.org/), and [Open-Meteo](https://open-meteo.com/). AQI reference is [CPCB National Air Quality Index](https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvQWJvdXRfQVFJLnBkZg%3D%3D).
+
+## Explore Smoke Trail
+
+Open the live dashboard for the next 48 hours of modeled air quality and smoke arrivals. Use Replay to compare forecasts with observations during October and November smoke events. These forecasts are experimental. Use CPCB for official air-quality readings. [Live dashboard](https://smoke-trail-delhi.streamlit.app/)
